@@ -1,0 +1,70 @@
+/* 
+ * ESTILOS ESPECÍFICOS - PÁGINA DE INSCRIPCIÓN 
+ * Escuela de Posgrado UNAC
+ */
+
+/* Efecto para que el texto resalte suavemente */
+.highlight-glow {
+    text-shadow: 0 0 10px rgba(234, 179, 8, 0.4);
+}
+
+.custom-bounce {
+    transition-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Estado Seleccionado: Áreas */
+.area-card.selected {
+    border-color: rgba(255, 193, 7, 0.6);
+    background: rgba(255, 193, 7, 0.05);
+    box-shadow: 0 0 20px rgba(255, 193, 7, 0.1);
+}
+.area-card.selected div {
+    background: rgba(255, 193, 7, 0.2);
+    color: #FFC107;
+}
+.area-card.selected span {
+    color: white;
+}
+
+/* Estado Seleccionado: Tipos de Programa */
+.tipo-card.selected {
+    border-color: rgba(255, 193, 7, 0.6);
+    background: rgba(255, 193, 7, 0.05);
+    box-shadow: 0 0 20px rgba(255, 193, 7, 0.1);
+}
+.tipo-card.selected div {
+    background: rgba(255, 193, 7, 0.2);
+    color: #FFC107;
+}
+.tipo-card.selected span {
+    color: white;
+}
+
+/* Estado Seleccionado: Medio de Captación */
+.medio-card.selected {
+    border-color: rgba(16, 185, 129, 0.6);
+    background: rgba(16, 185, 129, 0.05);
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.1);
+}
+.medio-card.selected div {
+    background: rgba(16, 185, 129, 0.2);
+    color: #10b981;
+}
+.medio-card.selected span {
+    color: white;
+}
+
+/* Scrollbar personalizado para la lista de programas */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(59, 130, 246, 0.2);
+    border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(59, 130, 246, 0.4);
+}

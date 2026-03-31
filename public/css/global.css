@@ -1,0 +1,99 @@
+/* public/css/global.css - Estilos globales y reset limpios */
+body { 
+    background-color: #0f172a; 
+    color: #f8fafc; 
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Scrollbar oscuro elegante */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(51, 65, 85, 0.5); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #FFC107; }
+
+/* Clase Glassmorphism para el Header/Componentes */
+.glass-pill {
+    background: rgba(30, 41, 59, 0.5);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Header Sticky Global (Subpáginas) */
+#sticky-header {
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, 48px);
+    width: max-content;
+    z-index: 9999 !important;
+    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+#sticky-header.is-scrolled {
+    transform: translate(-50%, 12px) scale(0.95);
+}
+/* Estado cuando el Blanco toca el Navbar (Trigger Temprano) */
+.is-nav-on-white #sticky-header .glass-pill {
+    background: rgba(10, 16, 29, 0.9) !important;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Estilo para los Dropdowns del Navbar (Subsecciones) */
+.nav-dropdown {
+    background: rgba(15, 23, 42, 0.85); /* Estado inicial Glassy Premium */
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: background 0.4s ease, border-color 0.4s ease;
+}
+
+/* Cuando el navbar está sobre blanco, los dropdowns también se vuelven sólidos para legibilidad */
+.is-nav-on-white .nav-dropdown {
+    background: rgba(10, 16, 29, 0.95) !important;
+    border-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Estado cuando el Blanco toca el Sidebar (Trigger Tardío) */
+.is-sidebar-on-white .social-panel {
+    background: rgba(10, 16, 29, 0.05) !important;
+    border-color: rgba(10, 16, 29, 0.2) !important;
+}
+
+.is-sidebar-on-white .social-link i {
+    color: #0A101D !important;
+}
+
+.social-link i, .contact-text {
+    transition: color 0.4s ease;
+}
+
+.is-sidebar-on-white .contact-text {
+    color: #0A101D !important;
+    opacity: 0.6;
+}
+
+/* EFECTO SHIMMER TEXT (Native CSS implementation) */
+@keyframes shimmer-animation {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+}
+
+.shimmer-text-effect {
+    display: inline-block;
+    background: linear-gradient(
+        90deg, 
+        rgba(255, 255, 255, 1) 0%, 
+        rgba(255, 255, 255, 1) 35%, 
+        rgba(255, 255, 255, 0.3) 50%, 
+        rgba(255, 255, 255, 1) 65%, 
+        rgba(255, 255, 255, 1) 100%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer-animation 3s linear infinite;
+    will-change: background-position;
+}
+

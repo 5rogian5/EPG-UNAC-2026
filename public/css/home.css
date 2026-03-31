@@ -1,0 +1,33 @@
+/* public/css/home.css - Estilos específicos para la vista Home */
+
+/* Efectos de transición ultra fluidos para el Header (Aceleración GPU) */
+#sticky-header {
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, calc(55vh - 50%));
+    transition: transform 1.4s cubic-bezier(0.22, 1, 0.36, 1), width 1.4s cubic-bezier(0.22, 1, 0.36, 1);
+    width: max-content;
+    will-change: transform;
+}
+
+#sticky-header.is-scrolled {
+    transform: translate(-50%, 24px) scale(0.95);
+}
+
+.header-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Animaciones Nativas 100% GPU-Acclerated (0% CPU cost del idle state) */
+@keyframes orb1 {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(4vw, -4vh); }
+}
+@keyframes orb2 {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(-4vw, 4vh); }
+}
+.animate-orb-1 { animation: orb1 12s ease-in-out infinite; will-change: transform; }
+.animate-orb-2 { animation: orb2 14s ease-in-out infinite; will-change: transform; }
